@@ -1,0 +1,9 @@
+1 Total revenue
+2 Top 5 products
+3 Top 5 cities
+4 Highest revenue category
+5 Lowest revenue category
+6 Monthly sales trend
+7 Quarterly sales analysis
+8 Running total sales
+9 Revenue contribution percentage by category
